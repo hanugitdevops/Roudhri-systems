@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Roudhri Systems Pvt Ltd - Our Leadership, History, Global Engineering Vision, and Core IT Values.">
+  <title>About Us | Roudhri Systems Pvt Ltd</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { DEFAULT: '#0F172A', light: '#1E293B', dark: '#0B132B' },
+            secondary: { DEFAULT: '#2563EB', hover: '#1D4ED8' },
+            accent: { DEFAULT: '#06B6D4', light: '#22D3EE' }
+          },
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
+</head>
+<body class="bg-white text-slate-800 font-body antialiased">
+
+  <!-- HEADER -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center space-x-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-cyan-400 p-0.5 shadow-lg shadow-cyan-500/20">
+            <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center">
+              <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <span class="font-heading font-bold text-xl tracking-tight text-white">ROUDHRI</span>
+            <span class="font-heading font-semibold text-xl tracking-tight text-cyan-400"> SYSTEMS</span>
+            <p class="text-[10px] text-slate-400 tracking-wider uppercase font-medium -mt-1">Pvt Ltd</p>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center space-x-8">
+          <a href="index.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Home</a>
+          <a href="about.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1 active">About</a>
+          <a href="services.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Services</a>
+          <a href="industries.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Industries</a>
+          <a href="technologies.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Technologies</a>
+          <a href="careers.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Careers</a>
+          <a href="contact.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Contact</a>
+        </nav>
+
+        <div class="flex items-center space-x-4">
+          <a href="contact.html" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl font-heading text-xs font-semibold uppercase tracking-wider text-white bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-700 hover:to-cyan-600 shadow-md">
+            Consult an Expert
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Navigation Menu" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-b border-slate-800 bg-slate-950/98 px-4 pt-3 pb-6 space-y-3">
+      <a href="index.html" class="block px-3 py-2 rounded-lg text-slate-300">Home</a>
+      <a href="about.html" class="block px-3 py-2 rounded-lg text-cyan-400 bg-slate-800/60">About Us</a>
+      <a href="services.html" class="block px-3 py-2 rounded-lg text-slate-300">Services</a>
+      <a href="industries.html" class="block px-3 py-2 rounded-lg text-slate-300">Industries</a>
+      <a href="technologies.html" class="block px-3 py-2 rounded-lg text-slate-300">Technologies</a>
+      <a href="careers.html" class="block px-3 py-2 rounded-lg text-slate-300">Careers</a>
+      <a href="contact.html" class="block px-3 py-2 rounded-lg text-slate-300">Contact Us</a>
+    </div>
+  </header>
+
+  <main class="pt-20">
+    <!-- HERO SECTION WITH RICH SPACE DARK BACKGROUND -->
+    <section class="bg-space-dark text-white py-24 relative overflow-hidden">
+      <div class="absolute inset-0 bg-glow-blue"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-3xl space-y-4">
+          <span class="text-cyan-400 text-xs font-semibold uppercase tracking-widest">Our Identity</span>
+          <h1 class="text-4xl sm:text-5xl font-heading font-extrabold tracking-tight">Engineering Digital Resilience & Global Growth</h1>
+          <p class="text-slate-300 text-lg leading-relaxed">
+            Roudhri Systems Pvt Ltd is a premier technology partner helping global organizations solve critical challenges through software craftmanship, cloud modernization, and artificial intelligence.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSION & VISION -->
+    <section class="py-20 bg-light-soft border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          
+          <div class="p-8 rounded-2xl bg-white border border-slate-200 space-y-4 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-blue-600/10 text-blue-600 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h2 class="text-2xl font-heading font-bold text-slate-900">Our Mission</h2>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              To empower enterprises across the globe with robust, scalable, and secure technology solutions that drive tangible business value, foster innovation, and create long-term competitive advantage.
+            </p>
+          </div>
+
+          <div class="p-8 rounded-2xl bg-white border border-slate-200 space-y-4 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-cyan-600/10 text-cyan-600 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+            </div>
+            <h2 class="text-2xl font-heading font-bold text-slate-900">Our Vision</h2>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              To become the world's most trusted software engineering and IT consulting company, recognized for enterprise reliability, cutting-edge AI integration, and zero-compromise security standards.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANY TIMELINE -->
+    <section class="py-20 bg-slate-950 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-cyan-400 text-xs font-semibold uppercase tracking-widest">Our Journey</span>
+          <h2 class="text-3xl font-heading font-bold text-white mt-2">A History of Innovation</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="glass-dark p-6 rounded-xl border border-slate-800 space-y-3">
+            <span class="text-2xl font-heading font-bold text-cyan-400">2016</span>
+            <h3 class="text-lg font-heading font-semibold text-white">Foundation</h3>
+            <p class="text-xs text-slate-400">Established in Hyderabad with a core team of senior cloud architects focusing on enterprise software.</p>
+          </div>
+
+          <div class="glass-dark p-6 rounded-xl border border-slate-800 space-y-3">
+            <span class="text-2xl font-heading font-bold text-cyan-400">2019</span>
+            <h3 class="text-lg font-heading font-semibold text-white">Global Expansion</h3>
+            <p class="text-xs text-slate-400">Expanded operations to North America & EMEA, serving Fortune 500 financial and healthcare clients.</p>
+          </div>
+
+          <div class="glass-dark p-6 rounded-xl border border-slate-800 space-y-3">
+            <span class="text-2xl font-heading font-bold text-cyan-400">2022</span>
+            <h3 class="text-lg font-heading font-semibold text-white">AI & Cloud Scale</h3>
+            <p class="text-xs text-slate-400">Launched dedicated AI & ML CoE (Center of Excellence) and achieved ISO 27001 certification.</p>
+          </div>
+
+          <div class="glass-dark p-6 rounded-xl border border-slate-800 space-y-3">
+            <span class="text-2xl font-heading font-bold text-cyan-400">2026</span>
+            <h3 class="text-lg font-heading font-semibold text-white">Next-Gen Ecosystem</h3>
+            <p class="text-xs text-slate-400">Over 250+ enterprise clients worldwide, leading autonomous AI agent systems & cloud DevOps governance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE VALUES -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-blue-600 text-xs font-semibold uppercase tracking-widest">Guiding Principles</span>
+          <h2 class="text-3xl font-heading font-bold text-slate-900 mt-2">What Drives Our Work</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+            <h3 class="text-lg font-heading font-bold text-slate-900">Uncompromising Security</h3>
+            <p class="text-xs text-slate-600">Zero-Trust policies and continuous compliance built into every development phase.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+            <h3 class="text-lg font-heading font-bold text-slate-900">Engineering Rigor</h3>
+            <p class="text-xs text-slate-600">Clean code standards, automated testing, and zero technical debt mindset.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+            <h3 class="text-lg font-heading font-bold text-slate-900">Client Transparency</h3>
+            <p class="text-xs text-slate-600">Direct access to sprint boards, bi-weekly demos, and clear metric reporting.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+            <h3 class="text-lg font-heading font-bold text-slate-900">Continuous Innovation</h3>
+            <p class="text-xs text-slate-600">Proactively researching emerging AI & cloud paradigms to keep clients ahead.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+      <p class="text-xs">&copy; 2026 Roudhri Systems Pvt Ltd. All rights reserved.</p>
+      <div class="flex justify-center space-x-6 text-xs text-slate-500">
+        <a href="index.html" class="hover:text-white">Home</a>
+        <a href="services.html" class="hover:text-white">Services</a>
+        <a href="careers.html" class="hover:text-white">Careers</a>
+        <a href="contact.html" class="hover:text-white">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

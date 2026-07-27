@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Roudhri Systems Pvt Ltd - Premier IT Consulting, Enterprise Software Development, Cloud Architecture & AI Engineering Solutions.">
+  <meta name="keywords" content="Roudhri Systems, IT Consulting, Software Development, Cloud Solutions, AI Development, DevOps, Cybersecurity">
+  <title>Roudhri Systems Pvt Ltd | Modern IT Consulting & Software Development</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { DEFAULT: '#0F172A', light: '#1E293B', dark: '#0B132B' },
+            secondary: { DEFAULT: '#2563EB', hover: '#1D4ED8' },
+            accent: { DEFAULT: '#06B6D4', light: '#22D3EE' }
+          },
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2306B6D4'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
+</head>
+<body class="bg-white text-slate-800 font-body antialiased selection:bg-cyan-500 selection:text-white">
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION BAR
+       ========================================================================== -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Logo -->
+        <a href="index.html" class="flex items-center space-x-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-cyan-400 p-0.5 shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition-transform duration-300">
+            <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center">
+              <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <span class="font-heading font-bold text-xl tracking-tight text-white group-hover:text-cyan-400 transition-colors">ROUDHRI</span>
+            <span class="font-heading font-semibold text-xl tracking-tight text-cyan-400"> SYSTEMS</span>
+            <p class="text-[10px] text-slate-400 tracking-wider uppercase font-medium -mt-1">Pvt Ltd</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-8">
+          <a href="index.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1 active">Home</a>
+          <a href="about.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">About</a>
+          <a href="services.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Services</a>
+          <a href="industries.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Industries</a>
+          <a href="technologies.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Technologies</a>
+          <a href="careers.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Careers</a>
+          <a href="contact.html" class="nav-link text-sm font-medium text-slate-200 hover:text-cyan-400 py-1">Contact</a>
+        </nav>
+
+        <!-- CTA & Mobile Toggle Button -->
+        <div class="flex items-center space-x-4">
+          <a href="contact.html" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl font-heading text-xs font-semibold uppercase tracking-wider text-white bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-700 hover:to-cyan-600 shadow-md shadow-blue-500/20 hover:shadow-cyan-500/30 transition-all duration-300 transform hover:-translate-y-0.5">
+            Consult an Expert
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Navigation Menu" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/80 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-b border-slate-800 bg-slate-950/98 backdrop-blur-xl px-4 pt-3 pb-6 space-y-3">
+      <a href="index.html" class="block px-3 py-2 rounded-lg text-base font-medium text-cyan-400 bg-slate-800/60">Home</a>
+      <a href="about.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white">About Us</a>
+      <a href="services.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white">Services</a>
+      <a href="industries.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white">Industries</a>
+      <a href="technologies.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white">Technologies</a>
+      <a href="careers.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white">Careers</a>
+      <a href="contact.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-300 hover:text-white">Contact Us</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         SECTION 1: HERO SECTION
+         ========================================================================== -->
+    <section class="relative min-h-screen pt-32 pb-24 bg-space-dark text-white flex items-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="assets/images/hero-bg.jpg" alt="Roudhri Systems Hero Technology Background" class="w-full h-full object-cover object-center opacity-25 scale-105 animate-pulse-glow" loading="eager" fetchpriority="high">
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-slate-950/70"></div>
+        <div class="absolute inset-0 bg-glow-blue"></div>
+        <div class="absolute inset-0 bg-glow-cyan"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <div class="lg:col-span-7 space-y-8 text-left">
+            <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-slate-800/90 border border-cyan-500/30 backdrop-blur-md shadow-sm">
+              <span class="flex h-2 w-2 relative">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+              </span>
+              <span class="text-xs font-semibold tracking-wide text-cyan-300 uppercase">Enterprise IT Consulting & Digital Engineering</span>
+            </div>
+
+            <h1 class="hero-heading text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold tracking-tight leading-tight text-white">
+              Architecting Next-Gen <br>
+              <span class="text-gradient-cyan">Digital Ecosystems</span> & AI Software
+            </h1>
+
+            <p class="text-lg sm:text-xl text-slate-300 max-w-2xl font-normal leading-relaxed">
+              Roudhri Systems Pvt Ltd empowers global enterprises, high-growth scale-ups, and public institutions with cutting-edge cloud engineering, custom software solutions, and AI-driven digital transformation.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-4 pt-2">
+              <a href="services.html" class="inline-flex items-center justify-center px-8 py-4 rounded-xl font-heading text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 shadow-lg shadow-blue-600/30 hover:shadow-blue-500/50 transition-all duration-300 transform hover:-translate-y-0.5">
+                <span>Explore Solutions</span>
+                <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                </svg>
+              </a>
+
+              <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 rounded-xl font-heading text-sm font-semibold text-slate-200 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 backdrop-blur-md transition-all duration-300">
+                Book Tech Consultation
+              </a>
+            </div>
+
+            <div class="pt-8 border-t border-slate-800/80 grid grid-cols-3 gap-6">
+              <div>
+                <div class="text-2xl sm:text-3xl font-heading font-bold text-white tracking-tight">
+                  <span class="counter-value" data-target="250" data-suffix="+">0</span>
+                </div>
+                <p class="text-xs text-slate-400 mt-1">Enterprise Clients</p>
+              </div>
+
+              <div>
+                <div class="text-2xl sm:text-3xl font-heading font-bold text-cyan-400 tracking-tight">
+                  <span class="counter-value" data-target="99" data-suffix=".9%">0</span>
+                </div>
+                <p class="text-xs text-slate-400 mt-1">SLA Uptime</p>
+              </div>
+
+              <div>
+                <div class="text-2xl sm:text-3xl font-heading font-bold text-blue-400 tracking-tight">
+                  <span class="counter-value" data-target="1500" data-suffix="+">0</span>
+                </div>
+                <p class="text-xs text-slate-400 mt-1">Projects Delivered</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Hero Right: Case Studies Carousel (ZERO-BLEED FIX) -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative rounded-2xl p-1 bg-gradient-to-b from-cyan-500/40 via-blue-500/20 to-transparent shadow-2xl">
+              
+              <div class="carousel-container" data-autoplay="6000">
+                <div class="glass-dark-card overflow-hidden">
+                  
+                  <!-- Card Header Bar -->
+                  <div class="flex items-center justify-between p-6 sm:p-8 pb-4 border-b border-slate-800">
+                    <span class="text-xs font-mono text-cyan-400 uppercase tracking-widest flex items-center">
+                      <span class="w-2 h-2 rounded-full bg-cyan-400 mr-2 animate-pulse"></span>
+                      Featured Case Studies
+                    </span>
+                    <div class="flex items-center space-x-2">
+                      <button type="button" class="carousel-prev p-1.5 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors" aria-label="Previous Slide">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                      </button>
+                      <button type="button" class="carousel-next p-1.5 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors" aria-label="Next Slide">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Viewport with ZERO padding -->
+                  <div class="carousel-viewport">
+                    <div class="carousel-track">
+                      
+                      <!-- Slide 1: Padding inside slide -->
+                      <div class="carousel-slide space-y-4 p-6 sm:p-8">
+                        <div class="flex items-center justify-between">
+                          <span class="px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-400 text-[10px] font-semibold uppercase">Fintech Architecture</span>
+                          <span class="text-xs font-mono text-slate-400">AWS + Kubernetes</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-white">Global Bank Microservices Core Modernization</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                          Refactored a legacy monolithic banking core into a high-concurrency microservice system processing $4.2B in daily transactions.
+                        </p>
+                        <div class="grid grid-cols-2 gap-3 pt-2">
+                          <div class="p-2.5 rounded-lg bg-slate-800/60 border border-slate-700/50">
+                            <span class="block text-xs font-bold text-emerald-400">99.99%</span>
+                            <span class="text-[10px] text-slate-400">Uptime SLA</span>
+                          </div>
+                          <div class="p-2.5 rounded-lg bg-slate-800/60 border border-slate-700/50">
+                            <span class="block text-xs font-bold text-cyan-400">&lt; 15ms</span>
+                            <span class="text-[10px] text-slate-400">API Latency</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Slide 2: Padding inside slide -->
+                      <div class="carousel-slide space-y-4 p-6 sm:p-8">
+                        <div class="flex items-center justify-between">
+                          <span class="px-2.5 py-1 rounded bg-blue-500/20 text-blue-400 text-[10px] font-semibold uppercase">Healthcare & AI</span>
+                          <span class="text-xs font-mono text-slate-400">PyTorch + Vector DB</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-white">HIPAA-Compliant AI Telehealth Data Engine</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                          Architected secure RAG AI pipelines to analyze 3M+ clinical records in real-time while maintaining strict Zero-Trust compliance.
+                        </p>
+                        <div class="grid grid-cols-2 gap-3 pt-2">
+                          <div class="p-2.5 rounded-lg bg-slate-800/60 border border-slate-700/50">
+                            <span class="block text-xs font-bold text-blue-400">HIPAA & SOC2</span>
+                            <span class="text-[10px] text-slate-400">Certified</span>
+                          </div>
+                          <div class="p-2.5 rounded-lg bg-slate-800/60 border border-slate-700/50">
+                            <span class="block text-xs font-bold text-cyan-400">3M+ Patients</span>
+                            <span class="text-[10px] text-slate-400">Active Records</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Slide 3: Padding inside slide -->
+                      <div class="carousel-slide space-y-4 p-6 sm:p-8">
+                        <div class="flex items-center justify-between">
+                          <span class="px-2.5 py-1 rounded bg-purple-500/20 text-purple-400 text-[10px] font-semibold uppercase">Cloud DevOps</span>
+                          <span class="text-xs font-mono text-slate-400">Terraform + EKS</span>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-white">Enterprise Multi-Region FinOps Cloud Migration</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                          Automated infrastructure deployment with Terraform & GitOps CI/CD, reducing cloud hosting overhead significantly.
+                        </p>
+                        <div class="grid grid-cols-2 gap-3 pt-2">
+                          <div class="p-2.5 rounded-lg bg-slate-800/60 border border-slate-700/50">
+                            <span class="block text-xs font-bold text-purple-400">38% Savings</span>
+                            <span class="text-[10px] text-slate-400">Cloud FinOps</span>
+                          </div>
+                          <div class="p-2.5 rounded-lg bg-slate-800/60 border border-slate-700/50">
+                            <span class="block text-xs font-bold text-emerald-400">Zero Downtime</span>
+                            <span class="text-[10px] text-slate-400">Deployment</span>
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+                </div>
+
+                <div class="carousel-dots flex justify-center space-x-2 pt-6"></div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 2: COMPANY INTRODUCTION
+         ========================================================================== -->
+    <section class="py-24 bg-light-soft text-slate-900 border-y border-slate-200/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-semibold tracking-wider uppercase">
+              About Roudhri Systems
+            </div>
+
+            <h2 class="text-3xl sm:text-4xl font-heading font-bold text-slate-900 tracking-tight leading-tight">
+              Driving Technological Excellence & Global Software Innovation
+            </h2>
+
+            <p class="text-slate-600 leading-relaxed">
+              Founded on the pillars of integrity, technological precision, and agility, <strong>Roudhri Systems Pvt Ltd</strong> delivers end-to-end IT consulting and software development services tailored for modern enterprise demands.
+            </p>
+
+            <p class="text-slate-600 leading-relaxed">
+              Our multidisciplinary team of senior software architects, cloud engineers, AI experts, and cybersecurity specialists work in close partnership with clients across North America, Europe, Asia-Pacific, and the Middle East to build scalable, resilient, and secure digital foundations.
+            </p>
+
+            <div class="grid grid-cols-2 gap-4 pt-4">
+              <div class="flex items-start space-x-3">
+                <div class="w-8 h-8 rounded-lg bg-blue-600/10 text-blue-600 flex items-center justify-center shrink-0 mt-1">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-heading font-semibold text-slate-900 text-sm">ISO 27001 Certified</h4>
+                  <p class="text-xs text-slate-500">Enterprise security compliance</p>
+                </div>
+              </div>
+
+              <div class="flex items-start space-x-3">
+                <div class="w-8 h-8 rounded-lg bg-cyan-600/10 text-cyan-600 flex items-center justify-center shrink-0 mt-1">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-heading font-semibold text-slate-900 text-sm">Agile Delivery</h4>
+                  <p class="text-xs text-slate-500">Bi-weekly sprint iterations</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4">
+              <a href="about.html" class="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-800 transition-colors">
+                <span>Read Full Company Story</span>
+                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl group border border-slate-200">
+              <img src="assets/images/digital-transform.jpg" alt="Roudhri Systems Digital Engineering Team" class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500" loading="lazy">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-900/30 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6 text-white p-5 rounded-xl backdrop-blur-md bg-slate-900/80 border border-white/10">
+                <p class="text-xs font-mono text-cyan-400 uppercase tracking-widest">Global Software Engineering</p>
+                <h3 class="text-lg font-heading font-semibold mt-1">Engineered for Scalability, Security & Speed</h3>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: OUR CORE CAPABILITIES (ZERO-BLEED CAROUSEL)
+         ========================================================================== -->
+    <section class="py-24 relative bg-slate-950 text-white overflow-hidden">
+      <!-- Background Image & Overlay -->
+      <div class="absolute inset-0 z-0">
+        <img src="assets/images/services-bg.jpg" alt="Roudhri Systems High Resolution Technology Background" class="w-full h-full object-cover object-center opacity-25 scale-105 animate-pulse-glow" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-slate-950/80"></div>
+        <div class="absolute inset-0 bg-glow-blue"></div>
+        <div class="absolute inset-0 bg-glow-cyan"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="carousel-container" data-autoplay="6500">
+          
+          <!-- Section Title & Header Controls -->
+          <div class="flex flex-col md:flex-row items-start md:items-end justify-between gap-6 mb-10">
+            <div>
+              <span class="px-3.5 py-1.5 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-semibold uppercase tracking-wider border border-cyan-500/30">Our Core Capabilities</span>
+              <h2 class="text-3xl sm:text-5xl font-heading font-bold text-white tracking-tight mt-3">End-to-End Enterprise Services</h2>
+            </div>
+            
+            <div class="flex items-center space-x-3 bg-slate-900/90 px-4 py-2 rounded-xl border border-slate-800 shrink-0">
+              <button type="button" class="carousel-prev p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-cyan-400 transition-colors" aria-label="Previous Capability">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+              </button>
+              <span class="text-xs font-mono text-slate-400 px-2">Pillars 1–6</span>
+              <button type="button" class="carousel-next p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-cyan-400 transition-colors" aria-label="Next Capability">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- OUTER GLASS CARD WITH STRICT OVERFLOW CLIPPING -->
+          <div class="glass-dark-card">
+            <div class="carousel-viewport">
+              <div class="carousel-track">
+                
+                <!-- Slide 1: Custom Software -->
+                <div class="carousel-slide p-6 sm:p-10 lg:p-12">
+                  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-500/20 text-blue-400 text-xs font-semibold uppercase">
+                        Pillar 01 / 06 &bull; Web & Mobile Engineering
+                      </div>
+                      <h3 class="text-2xl sm:text-3xl font-heading font-bold text-white">Custom Enterprise Software Development</h3>
+                      <p class="text-slate-300 text-sm leading-relaxed">
+                        We design and construct high-performance, fault-tolerant web platforms, mobile apps, and microservice architectures tailored to your exact business specifications. Clean REST/GraphQL APIs and zero-technical-debt codebases.
+                      </p>
+                      <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3 py-1 bg-slate-800/80 text-cyan-300 text-xs font-mono rounded-lg border border-slate-700">React / Next.js</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-cyan-300 text-xs font-mono rounded-lg border border-slate-700">Node.js / Express</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-cyan-300 text-xs font-mono rounded-lg border border-slate-700">Python FastAPI</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-cyan-300 text-xs font-mono rounded-lg border border-slate-700">Flutter Mobile</span>
+                      </div>
+                      <div class="pt-4">
+                        <a href="services.html" class="inline-flex items-center px-6 py-3 rounded-xl font-heading text-xs font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-colors">
+                          Learn More About Custom Software &rarr;
+                        </a>
+                      </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-slate-900/90 p-6 rounded-xl border border-slate-800 space-y-4">
+                      <div class="w-12 h-12 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                      </div>
+                      <h4 class="text-sm font-heading font-bold text-white">Key Deliverables</h4>
+                      <ul class="text-xs text-slate-300 space-y-2">
+                        <li class="flex items-center text-slate-300"><span class="text-cyan-400 mr-2">&check;</span> Multi-Tenant SaaS Platforms</li>
+                        <li class="flex items-center text-slate-300"><span class="text-cyan-400 mr-2">&check;</span> Cross-Platform Mobile Apps</li>
+                        <li class="flex items-center text-slate-300"><span class="text-cyan-400 mr-2">&check;</span> Federated API Gateways</li>
+                        <li class="flex items-center text-slate-300"><span class="text-cyan-400 mr-2">&check;</span> High-Throughput Databases</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 2: Cloud DevOps -->
+                <div class="carousel-slide p-6 sm:p-10 lg:p-12">
+                  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-400 text-xs font-semibold uppercase">
+                        Pillar 02 / 06 &bull; Multi-Cloud Operations
+                      </div>
+                      <h3 class="text-2xl sm:text-3xl font-heading font-bold text-white">Cloud Architecture & DevOps Operations</h3>
+                      <p class="text-slate-300 text-sm leading-relaxed">
+                        Accelerate your cloud journey with automated Infrastructure as Code (Terraform), Kubernetes orchestration, serverless microservices, and automated zero-downtime CI/CD release pipelines across AWS, Azure, and GCP.
+                      </p>
+                      <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3 py-1 bg-slate-800/80 text-cyan-300 text-xs font-mono rounded-lg border border-slate-700">AWS EKS / Lambda</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-cyan-300 text-xs font-mono rounded-lg border border-slate-700">Docker & Kubernetes</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-cyan-300 text-xs font-mono rounded-lg border border-slate-700">Terraform IaC</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-cyan-300 text-xs font-mono rounded-lg border border-slate-700">GitLab CI/CD</span>
+                      </div>
+                      <div class="pt-4">
+                        <a href="services.html" class="inline-flex items-center px-6 py-3 rounded-xl font-heading text-xs font-semibold text-white bg-cyan-600 hover:bg-cyan-500 transition-colors">
+                          Learn More About Cloud DevOps &rarr;
+                        </a>
+                      </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-slate-900/90 p-6 rounded-xl border border-slate-800 space-y-4">
+                      <div class="w-12 h-12 rounded-xl bg-cyan-600/20 text-cyan-400 flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 001-9.999 5.002 5.002 0 00-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+                      </div>
+                      <h4 class="text-sm font-heading font-bold text-white">Key Deliverables</h4>
+                      <ul class="text-xs text-slate-300 space-y-2">
+                        <li class="flex items-center text-slate-300"><span class="text-cyan-400 mr-2">&check;</span> Automated Cloud Migration</li>
+                        <li class="flex items-center text-slate-300"><span class="text-cyan-400 mr-2">&check;</span> Zero-Downtime Deployment</li>
+                        <li class="flex items-center text-slate-300"><span class="text-cyan-400 mr-2">&check;</span> Kubernetes Cluster Management</li>
+                        <li class="flex items-center text-slate-300"><span class="text-cyan-400 mr-2">&check;</span> 35% Avg FinOps Savings</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 3: AI & Machine Learning -->
+                <div class="carousel-slide p-6 sm:p-10 lg:p-12">
+                  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-purple-500/20 text-purple-400 text-xs font-semibold uppercase">
+                        Pillar 03 / 06 &bull; GenAI & Machine Intelligence
+                      </div>
+                      <h3 class="text-2xl sm:text-3xl font-heading font-bold text-white">AI & Machine Learning Engineering</h3>
+                      <p class="text-slate-300 text-sm leading-relaxed">
+                        Harness predictive analytics, computer vision, and Generative AI agents to turn enterprise data into real-time decision systems. Vector database indexing, RAG pipelines, and LLM fine-tuning tailored to your domain.
+                      </p>
+                      <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3 py-1 bg-slate-800/80 text-purple-300 text-xs font-mono rounded-lg border border-slate-700">PyTorch / TensorFlow</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-purple-300 text-xs font-mono rounded-lg border border-slate-700">OpenAI / Claude LLMs</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-purple-300 text-xs font-mono rounded-lg border border-slate-700">pgvector / Pinecone</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-purple-300 text-xs font-mono rounded-lg border border-slate-700">Snowflake Data Hub</span>
+                      </div>
+                      <div class="pt-4">
+                        <a href="services.html" class="inline-flex items-center px-6 py-3 rounded-xl font-heading text-xs font-semibold text-white bg-purple-600 hover:bg-purple-500 transition-colors">
+                          Learn More About AI Solutions &rarr;
+                        </a>
+                      </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-slate-900/90 p-6 rounded-xl border border-slate-800 space-y-4">
+                      <div class="w-12 h-12 rounded-xl bg-purple-600/20 text-purple-400 flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                      </div>
+                      <h4 class="text-sm font-heading font-bold text-white">Key Deliverables</h4>
+                      <ul class="text-xs text-slate-300 space-y-2">
+                        <li class="flex items-center text-slate-300"><span class="text-purple-400 mr-2">&check;</span> Custom GenAI RAG Workflows</li>
+                        <li class="flex items-center text-slate-300"><span class="text-purple-400 mr-2">&check;</span> Predictive Machine Learning</li>
+                        <li class="flex items-center text-slate-300"><span class="text-purple-400 mr-2">&check;</span> Automated Document Intelligence</li>
+                        <li class="flex items-center text-slate-300"><span class="text-purple-400 mr-2">&check;</span> Real-Time BI Analytics Dashboards</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 4: Cybersecurity -->
+                <div class="carousel-slide p-6 sm:p-10 lg:p-12">
+                  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-semibold uppercase">
+                        Pillar 04 / 06 &bull; Zero-Trust Security
+                      </div>
+                      <h3 class="text-2xl sm:text-3xl font-heading font-bold text-white">Cybersecurity & Regulatory Governance</h3>
+                      <p class="text-slate-300 text-sm leading-relaxed">
+                        Protect your enterprise against cyber threats with Zero-Trust architecture, automated penetration testing, vulnerability patch management, and strict ISO 27001, SOC 2, and HIPAA compliance auditing.
+                      </p>
+                      <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3 py-1 bg-slate-800/80 text-emerald-300 text-xs font-mono rounded-lg border border-slate-700">ISO 27001 Auditing</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-emerald-300 text-xs font-mono rounded-lg border border-slate-700">SOC 2 Type II</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-emerald-300 text-xs font-mono rounded-lg border border-slate-700">Zero-Trust Policies</span>
+                        <span class="px-3 py-1 bg-slate-800/80 text-emerald-300 text-xs font-mono rounded-lg border border-slate-700">Penetration Testing</span>
+                      </div>
+                      <div class="pt-4">
+                        <a href="services.html" class="inline-flex items-center px-6 py-3 rounded-xl font-heading text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-500 transition-colors">
+                          Learn More About Security Audits &rarr;
+                        </a>
+                      </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-slate-900/90 p-6 rounded-xl border border-slate-800 space-y-4">
+                      <div class="w-12 h-12 rounded-xl bg-emerald-600/20 text-emerald-400 flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                      </div>
+                      <h4 class="text-sm font-heading font-bold text-white">Key Deliverables</h4>
+                      <ul class="text-xs text-slate-300 space-y-2">
+                        <li class="flex items-center text-slate-300"><span class="text-emerald-400 mr-2">&check;</span> Vulnerability & Risk Audits</li>
+                        <li class="flex items-center text-slate-300"><span class="text-emerald-400 mr-2">&check;</span> Automated SAST/DAST Pipelines</li>
+                        <li class="flex items-center text-slate-300"><span class="text-emerald-400 mr-2">&check;</span> Zero-Trust Identity Encryption</li>
+                        <li class="flex items-center text-slate-300"><span class="text-emerald-400 mr-2">&check;</span> Regulatory Compliance Certification</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 5: IT Consulting -->
+                <div class="carousel-slide p-6 sm:p-10 lg:p-12">
+                  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-400 text-xs font-semibold uppercase">
+                        Pillar 05 / 06 &bull; Strategic Transformation
+                      </div>
+                      <h3 class="text-2xl sm:text-3xl font-heading font-bold text-white">IT Consulting & Legacy System Refactoring</h3>
+                      <p class="text-slate-300 text-sm leading-relaxed">
+                        Modernize legacy core monoliths into agile microservice ecosystems. Our senior enterprise architects provide technical due diligence, digital roadmapping, and CTO advisory for high-stakes software modernization.
+                      </p>
+                      <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3.5 py-1 bg-slate-800/80 text-amber-300 text-xs font-mono rounded-lg border border-slate-700">Monolith Refactoring</span>
+                        <span class="px-3.5 py-1 bg-slate-800/80 text-amber-300 text-xs font-mono rounded-lg border border-slate-700">Enterprise Architecture</span>
+                        <span class="px-3.5 py-1 bg-slate-800/80 text-amber-300 text-xs font-mono rounded-lg border border-slate-700">CTO Advisory</span>
+                      </div>
+                      <div class="pt-4">
+                        <a href="services.html" class="inline-flex items-center px-6 py-3 rounded-xl font-heading text-xs font-semibold text-white bg-amber-600 hover:bg-amber-500 transition-colors">
+                          Learn More About IT Consulting &rarr;
+                        </a>
+                      </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-slate-900/90 p-6 rounded-xl border border-slate-800 space-y-4">
+                      <div class="w-12 h-12 rounded-xl bg-amber-600/20 text-amber-400 flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                      </div>
+                      <h4 class="text-sm font-heading font-bold text-white">Key Deliverables</h4>
+                      <ul class="text-xs text-slate-300 space-y-2">
+                        <li class="flex items-center text-slate-300"><span class="text-amber-400 mr-2">&check;</span> Technical Due Diligence Audits</li>
+                        <li class="flex items-center text-slate-300"><span class="text-amber-400 mr-2">&check;</span> Architectural Roadmaps</li>
+                        <li class="flex items-center text-slate-300"><span class="text-amber-400 mr-2">&check;</span> Modernization Risk Mitigation</li>
+                        <li class="flex items-center text-slate-300"><span class="text-amber-400 mr-2">&check;</span> Strategic Executive Advisory</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 6: Managed Services -->
+                <div class="carousel-slide p-6 sm:p-10 lg:p-12">
+                  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-rose-500/20 text-rose-400 text-xs font-semibold uppercase">
+                        Pillar 06 / 06 &bull; 24/7 Mission-Critical Ops
+                      </div>
+                      <h3 class="text-2xl sm:text-3xl font-heading font-bold text-white">Managed IT Services & 24/7/365 Operations</h3>
+                      <p class="text-slate-300 text-sm leading-relaxed">
+                        Ensure continuous system availability with 24/7 telemetry monitoring, proactive patch management, automated incident response, and strict SLA enforcement across global infrastructure.
+                      </p>
+                      <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3.5 py-1 bg-slate-800/80 text-rose-300 text-xs font-mono rounded-lg border border-slate-700">Follow-the-Sun 24/7</span>
+                        <span class="px-3.5 py-1 bg-slate-800/80 text-rose-300 text-xs font-mono rounded-lg border border-slate-700">99.99% Uptime Guarantee</span>
+                        <span class="px-3.5 py-1 bg-slate-800/80 text-rose-300 text-xs font-mono rounded-lg border border-slate-700">Incident Response</span>
+                      </div>
+                      <div class="pt-4">
+                        <a href="services.html" class="inline-flex items-center px-6 py-3 rounded-xl font-heading text-xs font-semibold text-white bg-rose-600 hover:bg-rose-500 transition-colors">
+                          Learn More About Managed Ops &rarr;
+                        </a>
+                      </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-slate-900/90 p-6 rounded-xl border border-slate-800 space-y-4">
+                      <div class="w-12 h-12 rounded-xl bg-rose-600/20 text-rose-400 flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                      </div>
+                      <h4 class="text-sm font-heading font-bold text-white">Key Deliverables</h4>
+                      <ul class="text-xs text-slate-300 space-y-2">
+                        <li class="flex items-center text-slate-300"><span class="text-rose-400 mr-2">&check;</span> 24/7 Infrastructure Telemetry</li>
+                        <li class="flex items-center text-slate-300"><span class="text-rose-400 mr-2">&check;</span> Guaranteed Response SLAs</li>
+                        <li class="flex items-center text-slate-300"><span class="text-rose-400 mr-2">&check;</span> Active Patch & Security Maintenance</li>
+                        <li class="flex items-center text-slate-300"><span class="text-rose-400 mr-2">&check;</span> Enterprise Helpdesk Support</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Dots Navigation -->
+          <div class="carousel-dots flex justify-center space-x-2 pt-8"></div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: CLIENT TESTIMONIALS CAROUSEL
+         ========================================================================== -->
+    <section class="py-24 bg-mesh-gradient text-white relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+          <span class="text-cyan-400 text-xs font-semibold uppercase tracking-widest">Executive Testimonials</span>
+          <h2 class="text-3xl sm:text-4xl font-heading font-bold text-white tracking-tight">Trusted by C-Suite Leaders Worldwide</h2>
+          <p class="text-slate-300 text-base">Hear how Roudhri Systems transformed digital infrastructure for global leaders.</p>
+        </div>
+
+        <div class="max-w-4xl mx-auto">
+          <div class="carousel-container" data-autoplay="7000">
+            <div class="glass-dark-card relative overflow-hidden">
+              <button type="button" class="carousel-prev absolute left-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors z-20" aria-label="Previous Testimonial">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+              </button>
+              <button type="button" class="carousel-next absolute right-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors z-20" aria-label="Next Testimonial">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </button>
+
+              <div class="carousel-viewport">
+                <div class="carousel-track">
+                  
+                  <div class="carousel-slide text-center space-y-6 p-8 sm:p-12 px-12 sm:px-16">
+                    <div class="w-16 h-16 rounded-full bg-blue-600/20 text-cyan-400 mx-auto flex items-center justify-center font-serif text-3xl font-bold">“</div>
+                    <blockquote class="text-lg sm:text-xl text-slate-200 italic font-light leading-relaxed max-w-2xl mx-auto">
+                      "Roudhri Systems refactored our legacy core banking microservices with zero operational downtime. Their engineering precision, SLA discipline, and security compliance are best-in-class."
+                    </blockquote>
+                    <div>
+                      <h4 class="font-heading font-bold text-white text-lg">Marcus Vance</h4>
+                      <p class="text-xs text-cyan-400">Chief Technology Officer, Global Banking Corp (New York)</p>
+                    </div>
+                  </div>
+
+                  <div class="carousel-slide text-center space-y-6 p-8 sm:p-12 px-12 sm:px-16">
+                    <div class="w-16 h-16 rounded-full bg-cyan-600/20 text-cyan-400 mx-auto flex items-center justify-center font-serif text-3xl font-bold">“</div>
+                    <blockquote class="text-lg sm:text-xl text-slate-200 italic font-light leading-relaxed max-w-2xl mx-auto">
+                      "Their AI data engineering team constructed our HIPAA-compliant diagnostic platform 3 weeks ahead of schedule. Roudhri Systems is a true extension of our internal R&D group."
+                    </blockquote>
+                    <div>
+                      <h4 class="font-heading font-bold text-white text-lg">Dr. Elena Rostova</h4>
+                      <p class="text-xs text-cyan-400">VP of Digital Health, MedTech Global (Zurich)</p>
+                    </div>
+                  </div>
+
+                  <div class="carousel-slide text-center space-y-6 p-8 sm:p-12 px-12 sm:px-16">
+                    <div class="w-16 h-16 rounded-full bg-purple-600/20 text-purple-400 mx-auto flex items-center justify-center font-serif text-3xl font-bold">“</div>
+                    <blockquote class="text-lg sm:text-xl text-slate-200 italic font-light leading-relaxed max-w-2xl mx-auto">
+                      "The Cloud DevOps team at Roudhri automated our multi-region Kubernetes clusters on AWS, reducing monthly cloud infrastructure spend by 38% while improving deployment speed."
+                    </blockquote>
+                    <div>
+                      <h4 class="font-heading font-bold text-white text-lg">David Chen</h4>
+                      <p class="text-xs text-purple-400">Head of Infrastructure, Enterprise Logistics Inc (London)</p>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-dots flex justify-center space-x-2 pt-8"></div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: INDUSTRIES WE SERVE
+         ========================================================================== -->
+    <section class="py-24 bg-slate-950 text-white relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+          <div class="max-w-2xl space-y-3">
+            <span class="text-cyan-400 text-xs font-semibold uppercase tracking-widest">Industry Expertise</span>
+            <h2 class="text-3xl sm:text-4xl font-heading font-bold text-white tracking-tight">Domain Solutions Built for Regulatory Rigor</h2>
+          </div>
+          <a href="industries.html" class="mt-4 md:mt-0 text-sm font-semibold text-cyan-400 hover:text-cyan-300 flex items-center">
+            View all industry verticals <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <div class="glass-dark p-8 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-white mb-2">Healthcare & Life Sciences</h3>
+            <p class="text-slate-400 text-sm">HIPAA-compliant EHR integration, telemedicine portals, clinical data analytics, and medical image processing.</p>
+          </div>
+
+          <div class="glass-dark p-8 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-white mb-2">Fintech & Banking</h3>
+            <p class="text-slate-400 text-sm">PCI-DSS compliant payment gateways, fraud detection ML models, algorithmic core banking, and blockchain ledgers.</p>
+          </div>
+
+          <div class="glass-dark p-8 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-white mb-2">E-Commerce & Retail</h3>
+            <p class="text-slate-400 text-sm">Omnichannel platforms, headless commerce architecture, real-time inventory synchronization, and personalized recommendation engines.</p>
+          </div>
+
+          <div class="glass-dark p-8 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-white mb-2">Logistics & Supply Chain</h3>
+            <p class="text-slate-400 text-sm">IoT fleet tracking, route optimization algorithms, warehouse management systems, and automated dispatch workflows.</p>
+          </div>
+
+          <div class="glass-dark p-8 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-white mb-2">EdTech & Learning</h3>
+            <p class="text-slate-400 text-sm">Interactive LMS platforms, virtual classroom APIs, AI tutoring agents, and adaptive student assessment tools.</p>
+          </div>
+
+          <div class="glass-dark p-8 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all duration-300">
+            <div class="w-12 h-12 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-white mb-2">Energy & Utilities</h3>
+            <p class="text-slate-400 text-sm">Smart grid telemetry monitoring, predictive maintenance models, SCADA integration, and sustainability reporting suites.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 6: TECHNOLOGY EXPERTISE
+         ========================================================================== -->
+    <section class="py-24 bg-light-cyan text-slate-900 border-y border-slate-200/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto space-y-4">
+          <span class="px-3.5 py-1.5 rounded-full bg-blue-100 text-blue-800 text-xs font-semibold uppercase tracking-wider">Tech Ecosystem</span>
+          <h2 class="text-3xl sm:text-4xl font-heading font-bold text-slate-900 tracking-tight">Modern Technology Stack</h2>
+          <p class="text-slate-600 text-base">We leverage battle-tested frameworks, cloud infrastructure, and modern languages to build future-proof systems.</p>
+        </div>
+
+        <div class="tab-container mt-12">
+          <div class="flex flex-wrap justify-center gap-3 mb-10">
+            <button data-tab="tab-frontend" class="tab-btn active px-6 py-3 rounded-xl font-heading text-xs font-semibold uppercase tracking-wider transition-all duration-300">Frontend</button>
+            <button data-tab="tab-backend" class="tab-btn bg-slate-800 text-slate-300 px-6 py-3 rounded-xl font-heading text-xs font-semibold uppercase tracking-wider hover:bg-slate-700 transition-all duration-300">Backend & Microservices</button>
+            <button data-tab="tab-cloud" class="tab-btn bg-slate-800 text-slate-300 px-6 py-3 rounded-xl font-heading text-xs font-semibold uppercase tracking-wider hover:bg-slate-700 transition-all duration-300">Cloud & DevOps</button>
+            <button data-tab="tab-ai" class="tab-btn bg-slate-800 text-slate-300 px-6 py-3 rounded-xl font-heading text-xs font-semibold uppercase tracking-wider hover:bg-slate-700 transition-all duration-300">AI / ML & Data</button>
+          </div>
+
+          <div id="tab-frontend" class="tab-content grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm hover:shadow-md transition-shadow">
+              <span class="font-bold text-slate-900 text-lg block font-heading">React.js</span>
+              <span class="text-xs text-slate-500 block">SPA & Next.js</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm hover:shadow-md transition-shadow">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Vue.js</span>
+              <span class="text-xs text-slate-500 block">Nuxt & Composition</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm hover:shadow-md transition-shadow">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Angular</span>
+              <span class="text-xs text-slate-500 block">Enterprise Web</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm hover:shadow-md transition-shadow">
+              <span class="font-bold text-slate-900 text-lg block font-heading">TypeScript</span>
+              <span class="text-xs text-slate-500 block">Strict Type Safety</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm hover:shadow-md transition-shadow">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Tailwind CSS</span>
+              <span class="text-xs text-slate-500 block">Utility-First UI</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm hover:shadow-md transition-shadow">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Flutter / RN</span>
+              <span class="text-xs text-slate-500 block">Cross-Platform Mobile</span>
+            </div>
+          </div>
+
+          <div id="tab-backend" class="tab-content hidden grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Node.js</span>
+              <span class="text-xs text-slate-500 block">Express & NestJS</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Python</span>
+              <span class="text-xs text-slate-500 block">FastAPI & Django</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Java</span>
+              <span class="text-xs text-slate-500 block">Spring Boot 3</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">.NET Core</span>
+              <span class="text-xs text-slate-500 block">C# Microservices</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Go (Golang)</span>
+              <span class="text-xs text-slate-500 block">High Throughput</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">GraphQL</span>
+              <span class="text-xs text-slate-500 block">Federated APIs</span>
+            </div>
+          </div>
+
+          <div id="tab-cloud" class="tab-content hidden grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">AWS</span>
+              <span class="text-xs text-slate-500 block">Serverless & EKS</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Microsoft Azure</span>
+              <span class="text-xs text-slate-500 block">Enterprise Cloud</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Google Cloud</span>
+              <span class="text-xs text-slate-500 block">BigQuery & GKE</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Docker</span>
+              <span class="text-xs text-slate-500 block">Containerization</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Kubernetes</span>
+              <span class="text-xs text-slate-500 block">Orchestration</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Terraform</span>
+              <span class="text-xs text-slate-500 block">Infrastructure as Code</span>
+            </div>
+          </div>
+
+          <div id="tab-ai" class="tab-content hidden grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">PyTorch</span>
+              <span class="text-xs text-slate-500 block">Deep Learning</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">TensorFlow</span>
+              <span class="text-xs text-slate-500 block">Model Deployment</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">OpenAI / LLMs</span>
+              <span class="text-xs text-slate-500 block">RAG & Vector Search</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">PostgreSQL</span>
+              <span class="text-xs text-slate-500 block">pgvector & Relational</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">MongoDB</span>
+              <span class="text-xs text-slate-500 block">NoSQL Scale</span>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-slate-200 text-center space-y-2 shadow-sm">
+              <span class="font-bold text-slate-900 text-lg block font-heading">Snowflake</span>
+              <span class="text-xs text-slate-500 block">Data Warehousing</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 7: WHY CHOOSE ROUDHRI SYSTEMS
+         ========================================================================== -->
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <div class="lg:col-span-5 space-y-6">
+            <span class="px-3.5 py-1.5 rounded-full bg-blue-100 text-blue-800 text-xs font-semibold uppercase tracking-wider">The Roudhri Advantage</span>
+            <h2 class="text-3xl sm:text-4xl font-heading font-bold text-slate-900 tracking-tight leading-tight">
+              Why Global Enterprises Partner With Us
+            </h2>
+            <p class="text-slate-600 leading-relaxed">
+              We combine deep technical mastery with business acumen, delivering engineering outcomes that minimize risk and maximize ROI.
+            </p>
+
+            <div class="space-y-4 pt-2">
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 rounded-xl bg-blue-600/10 text-blue-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-heading font-bold text-slate-900 text-base">Security-First Mindset</h4>
+                  <p class="text-sm text-slate-500">Zero-Trust architecture embedded into every line of code from day one.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 rounded-xl bg-cyan-600/10 text-cyan-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-heading font-bold text-slate-900 text-base">Top 1% Engineering Talent</h4>
+                  <p class="text-sm text-slate-500">Rigorous hiring standards ensuring senior domain expertise on every project.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 rounded-xl bg-emerald-600/10 text-emerald-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-heading font-bold text-slate-900 text-base">Predictable Agile Delivery</h4>
+                  <p class="text-sm text-slate-500">Transparent sprint velocity, bi-weekly demos, and guaranteed milestone fulfillment.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="p-8 rounded-2xl bg-slate-900 text-white space-y-4">
+              <div class="text-cyan-400 font-mono text-xs uppercase tracking-widest">Guaranteed SLA</div>
+              <h3 class="text-3xl font-heading font-extrabold text-white">99.9%</h3>
+              <p class="text-slate-300 text-sm">System availability & mission-critical operational uptime support.</p>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-blue-600 text-white space-y-4">
+              <div class="text-blue-200 font-mono text-xs uppercase tracking-widest">Cost Efficiency</div>
+              <h3 class="text-3xl font-heading font-extrabold text-white">35% Avg</h3>
+              <p class="text-blue-100 text-sm">Reduction in cloud infrastructure overhead post-refactoring.</p>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-slate-100 text-slate-900 space-y-4">
+              <div class="text-slate-500 font-mono text-xs uppercase tracking-widest">Client Satisfaction</div>
+              <h3 class="text-3xl font-heading font-extrabold text-slate-900">4.9 / 5.0</h3>
+              <p class="text-slate-600 text-sm">Consistently rated as top IT consulting partner by C-level executives.</p>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 text-white space-y-4">
+              <div class="text-white/80 font-mono text-xs uppercase tracking-widest">Global Support</div>
+              <h3 class="text-3xl font-heading font-extrabold text-white">24 / 7 / 365</h3>
+              <p class="text-white/90 text-sm">Follow-the-sun monitoring and dedicated incident handling team.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 8: DEVELOPMENT PROCESS
+         ========================================================================== -->
+    <section class="py-24 bg-space-dark text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+          <span class="text-cyan-400 text-xs font-semibold uppercase tracking-widest">Proven Methodology</span>
+          <h2 class="text-3xl sm:text-4xl font-heading font-bold text-white tracking-tight">Our 5-Step Execution Roadmap</h2>
+          <p class="text-slate-400 text-base">A disciplined engineering workflow built for clarity, speed, and continuous risk mitigation.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+          
+          <div class="glass-dark p-6 rounded-xl border border-slate-800 relative">
+            <span class="text-4xl font-heading font-black text-blue-500/30 absolute top-4 right-4">01</span>
+            <h3 class="text-lg font-heading font-bold text-white mb-2">Discovery</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">Requirements analysis, technical feasibility audit, and scope definition.</p>
+          </div>
+
+          <div class="glass-dark p-6 rounded-xl border border-slate-800 relative">
+            <span class="text-4xl font-heading font-black text-cyan-500/30 absolute top-4 right-4">02</span>
+            <h3 class="text-lg font-heading font-bold text-white mb-2">Architecture</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">High-level cloud topology, database schema design, and security blueprint.</p>
+          </div>
+
+          <div class="glass-dark p-6 rounded-xl border border-slate-800 relative">
+            <span class="text-4xl font-heading font-black text-emerald-500/30 absolute top-4 right-4">03</span>
+            <h3 class="text-lg font-heading font-bold text-white mb-2">Agile Sprints</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">Bi-weekly code iterations, test-driven development, and active demos.</p>
+          </div>
+
+          <div class="glass-dark p-6 rounded-xl border border-slate-800 relative">
+            <span class="text-4xl font-heading font-black text-purple-500/30 absolute top-4 right-4">04</span>
+            <h3 class="text-lg font-heading font-bold text-white mb-2">QA & Deploy</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">Automated integration testing, vulnerability patch audits, and CI/CD rollout.</p>
+          </div>
+
+          <div class="glass-dark p-6 rounded-xl border border-slate-800 relative">
+            <span class="text-4xl font-heading font-black text-amber-500/30 absolute top-4 right-4">05</span>
+            <h3 class="text-lg font-heading font-bold text-white mb-2">Managed Ops</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">24/7 telemetry monitoring, performance optimization, and SLA support.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 9: CALL-TO-ACTION
+         ========================================================================== -->
+    <section class="py-20 bg-cta-mesh text-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-8">
+        <h2 class="text-3xl sm:text-5xl font-heading font-extrabold tracking-tight">
+          Ready to Modernize Your Enterprise Infrastructure?
+        </h2>
+        <p class="text-lg text-slate-300 max-w-2xl mx-auto">
+          Schedule an introductory discovery session with Roudhri Systems' senior technology consultants today.
+        </p>
+        <div>
+          <a href="contact.html" class="inline-flex items-center justify-center px-10 py-4 rounded-xl font-heading text-sm font-semibold uppercase tracking-wider text-slate-950 bg-cyan-400 hover:bg-cyan-300 shadow-xl shadow-cyan-400/20 transition-all duration-300 transform hover:-translate-y-0.5">
+            Schedule Tech Consultation
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 10: CONTACT PREVIEW
+         ========================================================================== -->
+    <section class="py-24 bg-white text-slate-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          
+          <div class="lg:col-span-5 space-y-6">
+            <span class="px-3.5 py-1.5 rounded-full bg-cyan-100 text-cyan-800 text-xs font-semibold uppercase tracking-wider">Get In Touch</span>
+            <h2 class="text-3xl font-heading font-bold text-slate-900">Let's Discuss Your Next Big Software Initiative</h2>
+            <p class="text-slate-600 text-sm leading-relaxed">Fill out the form or reach out directly to our corporate consulting office.</p>
+
+            <div class="space-y-4 pt-4">
+              <div class="flex items-center space-x-4">
+                <div class="w-10 h-10 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <div>
+                  <p class="text-xs text-slate-500 font-medium">Email Inquiries</p>
+                  <a href="mailto:contact@roudhri.com" class="text-sm font-semibold text-slate-900 hover:text-blue-600">contact@roudhri.com</a>
+                </div>
+              </div>
+
+              <div class="flex items-center space-x-4">
+                <div class="w-10 h-10 rounded-lg bg-cyan-100 text-cyan-600 flex items-center justify-center">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <div>
+                  <p class="text-xs text-slate-500 font-medium">Phone Support</p>
+                  <a href="tel:+918000123456" class="text-sm font-semibold text-slate-900 hover:text-blue-600">+91 (800) 012-3456</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-slate-50 p-8 rounded-2xl border border-slate-200">
+            <form id="contact-form" class="space-y-6">
+              <div id="form-response" class="hidden"></div>
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label for="name" class="block text-xs font-semibold text-slate-700 uppercase mb-2">Full Name *</label>
+                  <input type="text" id="name" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-600 outline-none text-sm" placeholder="John Doe">
+                </div>
+                <div>
+                  <label for="email" class="block text-xs font-semibold text-slate-700 uppercase mb-2">Work Email *</label>
+                  <input type="email" id="email" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-600 outline-none text-sm" placeholder="john@company.com">
+                </div>
+              </div>
+
+              <div>
+                <label for="service" class="block text-xs font-semibold text-slate-700 uppercase mb-2">Interested Service</label>
+                <select id="service" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-600 outline-none text-sm bg-white">
+                  <option value="custom-software">Custom Software Development</option>
+                  <option value="cloud-devops">Cloud Architecture & DevOps</option>
+                  <option value="ai-analytics">AI & Machine Learning</option>
+                  <option value="cybersecurity">Cybersecurity & Governance</option>
+                  <option value="it-consulting">IT Consulting & Modernization</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-semibold text-slate-700 uppercase mb-2">Project Brief *</label>
+                <textarea id="message" rows="4" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-600 outline-none text-sm" placeholder="Tell us about your project goals, timelines, and technical requirements..."></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-4 rounded-xl font-heading text-xs font-semibold uppercase tracking-wider text-white bg-blue-600 hover:bg-blue-700 shadow-md transition-all">
+                Send Inquiry Message
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 text-slate-400 pt-16 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        
+        <div class="lg:col-span-2 space-y-4">
+          <a href="index.html" class="flex items-center space-x-3">
+            <div class="w-8 h-8 rounded-lg bg-cyan-500 flex items-center justify-center text-slate-950">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <span class="font-heading font-bold text-lg text-white tracking-tight">ROUDHRI SYSTEMS</span>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+            Roudhri Systems Pvt Ltd is a premier IT consulting and software development enterprise committed to engineering resilient digital solutions.
+          </p>
+          <p class="text-xs text-slate-500">ISO 27001 Certified | SOC 2 Compliant</p>
+        </div>
+
+        <div>
+          <h4 class="font-heading font-semibold text-white text-sm uppercase tracking-wider mb-4">Company</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="about.html" class="hover:text-cyan-400 transition-colors">About Us</a></li>
+            <li><a href="services.html" class="hover:text-cyan-400 transition-colors">Our Services</a></li>
+            <li><a href="industries.html" class="hover:text-cyan-400 transition-colors">Industries</a></li>
+            <li><a href="technologies.html" class="hover:text-cyan-400 transition-colors">Tech Stack</a></li>
+            <li><a href="careers.html" class="hover:text-cyan-400 transition-colors">Careers</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading font-semibold text-white text-sm uppercase tracking-wider mb-4">Solutions</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="services.html" class="hover:text-cyan-400 transition-colors">Custom Software</a></li>
+            <li><a href="services.html" class="hover:text-cyan-400 transition-colors">Cloud & DevOps</a></li>
+            <li><a href="services.html" class="hover:text-cyan-400 transition-colors">AI & Machine Learning</a></li>
+            <li><a href="services.html" class="hover:text-cyan-400 transition-colors">Cybersecurity</a></li>
+            <li><a href="services.html" class="hover:text-cyan-400 transition-colors">IT Consulting</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading font-semibold text-white text-sm uppercase tracking-wider mb-4">Global HQ</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Roudhri Systems Pvt Ltd<br>
+            Tech Park Tower 4, Phase 2<br>
+            Hyderabad, Telangana 500081<br>
+            India
+          </p>
+          <div class="pt-3">
+            <a href="contact.html" class="text-xs text-cyan-400 font-semibold hover:underline">View All Branch Locations &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
+        <p>&copy; 2026 Roudhri Systems Pvt Ltd. All rights reserved.</p>
+        <div class="flex space-x-6 mt-4 sm:mt-0">
+          <a href="contact.html" class="hover:text-slate-400 transition-colors">Privacy Policy</a>
+          <a href="contact.html" class="hover:text-slate-400 transition-colors">Terms of Service</a>
+          <a href="contact.html" class="hover:text-slate-400 transition-colors">Security Statement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
